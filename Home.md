@@ -5,7 +5,7 @@ Cette application est une solution de demonstration des capacités de IONC2, ANG
 * test des fonctionnalités innovantes
 * valider le fonctionnement multi-platforme
 
-Liste des plugins en tests: 
+## Liste des plugins en tests: 
 * cordova-plugin-device 1.1.2 "Device"
 * cordova-plugin-console 1.0.3 "Console"
 * cordova-plugin-whitelist 1.2.2 "Whitelist"
@@ -23,3 +23,8 @@ Liste des plugins en tests:
 * uk.co.workingedge.phonegap.plugin.launchnavigator 3.0.4 "Launch Navigator"
 * cordova-plugin-image-picker 1.1.1 "ImagePicker"
 * cordova-plugin-inappbrowser 1.4.0 "InAppBrowser"
+
+## Documentations
+* [Ionic 2](ionicframework.com/docs/v2)
+* [Angular 2 ](https://angular.io/)
+* [Cordova](https://cordova.apache.org/)
